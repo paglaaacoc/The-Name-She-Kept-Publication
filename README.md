@@ -10,6 +10,7 @@ Proud, sharp-tongued and raised to believe that the Malfoy name meant everything
 
 ## Read the novel
 
+- [Read on Wattpad](https://www.wattpad.com/story/420689545)
 - [Read the complete manuscript](The_Name_She_Kept.md)
 - [EPUB reader edition](The_Name_She_Kept.epub)
 - [Publication provenance](PROVENANCE.md)
