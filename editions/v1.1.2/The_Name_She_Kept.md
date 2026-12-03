@@ -397,6 +397,7 @@ She gave him a little shove. “Watch.”
 When Lockhart flew backwards under Snape’s spell, Driana folded her arms, smug as a prophet. When the snake appeared, the satisfaction vanished.
 
 Harry moved towards it. The words leaving his mouth sounded strange, intimate and entirely wrong. The snake obeyed him.
+
 Driana stared at Harry as though someone had opened a door in the wall and shown her a room she hadn’t known existed.
 
 Afterward she cornered him near the stairs.
@@ -796,6 +797,7 @@ Krum examined her thoughtfully. “You could ask him these questions.”
 Driana disliked him enormously for being correct.
 
 When Harry’s name came from the Goblet of Fire that evening, she confronted him outside Gryffindor Tower and called him arrogant, reckless, selfish, desperate for glory. Harry stared at her with the dazed exhaustion of someone who had been accused of something all evening.
+
 “You think I wanted this?” he asked.
 
 “I think you are too careless to consider what might happen to you.”
@@ -1195,6 +1197,7 @@ After the false Moody was unmasked, Snape told her that Crouch had admitted sugg
 She wrote Harry a letter during the summer. She crossed out Dear Harry, tried Potter, and then tore the paper in two.
 
 She did not send it.
+
 # Part Three: The Wrong Sort of Courage
 
 
@@ -1595,6 +1598,7 @@ Hermione stared at him. “I thought something might have happened after the lak
 “She called me—” Hermione stopped. Her lips pressed together.
 
 Driana’s face changed. She sat very still.
+
 “I know,” Harry said quietly. “I haven’t forgotten.”
 
 Hermione looked from him to Driana. “Does Ron know?”
@@ -1994,6 +1998,7 @@ She could have told Harry. He would have come running. He would have tried to pu
 She imagined both outcomes every night. Neither ended well.
 
 ## Chapter 15 — A Spell Without a Name
+
 In October, Katie Bell was carried to the hospital after touching a cursed necklace. Driana had never meant her to be the one who opened the package.
 
 That explanation became less useful every time she repeated it to herself.
@@ -2393,6 +2398,7 @@ Her eyes filled. “Then what can we promise?”
 “To try to get home to each other.”
 
 She took his hand. “All right.”
+
 ✦
 
 They did not ask Hermione. Harry knew exactly what she would say, and Driana suspected she would be right. Instead they went to Snape, asking him to witness their marriage and ward it against anyone else’s interference.
@@ -2792,6 +2798,7 @@ She was still frightened at dinner. Sometimes she heard herself laughing when Be
 She rolled the silver ring around her finger.
 
 “Where are you?” she whispered.
+
 The metal warmed briefly. For an instant she remembered the silver light that had risen between their hands beneath the castle, the part of the ceremony even Snape had been unable to explain.
 
 Before they had left Hogwarts, Snape had told her that the light appeared to have come from Potter’s scar, not the rings. Whatever else it was, he had said, she was not to count on it as protection. She had not liked the way he looked at her when he said it.
@@ -3191,6 +3198,7 @@ Lyra laughed, then coughed. She sat up, pulled a wand from Narcissa’s sleeve a
 “Of course.”
 
 She stood on unsteady legs and ran towards the castle.
+
 ✦
 
 The first person Driana met in the entrance hall was Ron Weasley.
@@ -3590,6 +3598,7 @@ They stood there until the scarlet carriages were gone.
 Lyra slipped her hand into his. Once, a girl with a borrowed name had done everything possible to make him let go. Now she held on without needing to prove anything.
 
 “Home,” she said.
+
 And they went together.
 
 THE END
