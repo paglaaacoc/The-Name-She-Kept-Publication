@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+<title id="title">Literary-Editor</title><desc id="desc">An open cyan and violet book framed by a luminous diamond against a dark navy rounded-square tile.</desc>
+<defs>
+ <linearGradient id="tile" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#101c35"/><stop offset=".55" stop-color="#090f24"/><stop offset="1" stop-color="#101532"/></linearGradient>
+ <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#42d8ff"/><stop offset=".47" stop-color="#85a5ff"/><stop offset=".75" stop-color="#a389ff"/><stop offset="1" stop-color="#5becff"/></linearGradient>
+ <linearGradient id="leftPage" x1=".08" y1=".02" x2=".89" y2="1"><stop stop-color="#eeffff"/><stop offset=".54" stop-color="#a7deff"/><stop offset="1" stop-color="#72a9ff"/></linearGradient>
+ <linearGradient id="rightPage" x1="0" y1=".2" x2="1" y2="1"><stop stop-color="#f1ffff"/><stop offset=".49" stop-color="#bdd5ff"/><stop offset="1" stop-color="#b299ff"/></linearGradient>
+</defs>
+<rect width="512" height="512" fill="url(#tile)"/><rect x="14" y="14" width="484" height="484" rx="98" fill="none" stroke="#305cb4" stroke-width="10"/>
+<rect x="25" y="25" width="462" height="462" rx="88" fill="none" stroke="#457fe1" opacity=".38" stroke-width="3"/>
+<path d="M256 58 L455 255 L256 453 L57 255 Z" fill="none" stroke="#0b1634" stroke-width="29" stroke-linejoin="round"/>
+<path d="M256 58 L455 255 L256 453 L57 255 Z" fill="none" stroke="url(#frame)" stroke-width="20" stroke-linejoin="round"/>
+<path d="M256 96 L415 255 L256 414 L97 255 Z" fill="#081327" opacity=".62"/>
+<path d="M112 192 L148 198 Q204 184 256 241 Q308 184 364 198 L400 192 L400 344 L366 336 Q305 324 256 388 Q205 324 146 336 L112 344 Z" fill="#8a73ff" stroke="#081224" stroke-width="15" stroke-linejoin="round"/>
+<path d="M139 166 Q210 170 256 225 Q303 170 374 166 L374 322 Q309 313 256 377 Q203 313 139 322 Z" fill="#0d1a3c" stroke="#071124" stroke-width="13" stroke-linejoin="round"/>
+<path d="M145 165 Q210 159 249 216 L249 357 Q199 308 145 316 Z" fill="url(#leftPage)"/>
+<path d="M367 165 Q302 159 263 216 L263 357 Q313 308 367 316 Z" fill="url(#rightPage)"/>
+<path d="M145 316 Q210 309 255 376 Q302 309 367 316" fill="none" stroke="#52bfff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M255 212 L255 373" stroke="#1c3774" stroke-width="11" stroke-linecap="round"/>
+<path d="M153 191 Q209 192 235 225" fill="none" stroke="#ffffff" stroke-opacity=".25" stroke-width="10"/>
+<path d="M278 225 Q305 192 357 190" fill="none" stroke="#ffffff" stroke-opacity=".22" stroke-width="10"/>
+</svg>
