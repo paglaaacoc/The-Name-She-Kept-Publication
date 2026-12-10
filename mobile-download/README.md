@@ -1,0 +1,4 @@
+# Literary Editor Mobile 2.0 beta 7.2
+Compiled pre-audit PWA only. Source ee649b27a69e55db2135fd8154132b9cd27d62d8. Packaging CI 48643036399: 18 core, 29 Chromium, 20 Linux WebKit tests passed. Locked dependencies, zero reported runtime vulnerabilities, ZIP integrity passed.
+Cold-start resume restores manuscript, chapter, selected alternative, mode, protected-source view and scroll position; startup Library preference available. Actual network interruption offline test passed in both browsers. No database schema or accepted shell change. Physical iPhone acceptance and independent audit remain outstanding.
+Save verified external backups, extract and upload the entire ZIP to the same HTTPS origin/path, close associated instances and reopen online. Do not clear website data or uninstall the PWA. Verify version, cold close and reopen. No manuscript data in package.
